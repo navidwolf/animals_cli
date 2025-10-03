@@ -1,0 +1,19 @@
+{
+  "cat": [
+    {"file": "cat1.jpg", "title": "Cute Cat 1", "caption": "Sleeping peacefully."},
+    {"file": "cat2.jpg", "title": "Cute Cat 2", "caption": "Playful and adorable."},
+    {"file": "cat3.jpg", "title": "Cute Cat 3", "caption": "Curious little face."},
+    {"file": "cat4.jpg", "title": "Cute Cat 4", "caption": "Looking out the window."},
+    {"file": "cat1-short.mp4", "title": "Cat Video", "caption": "Short video of cat playing."}
+  ],
+  "dog": [
+    {"file": "dog1.jpg", "title": "Dog 1", "caption": "Happy dog!"},
+    {"file": "dog2.jpg", "title": "Dog 2", "caption": "Running in park."},
+    {"file": "dog3.jpg", "title": "Dog 3", "caption": "Sleeping dog."},
+    {"file": "dog4.jpg", "title": "Dog 4", "caption": "Dog with toy."},
+    {"file": "dog5.jpg", "title": "Dog 5", "caption": "Curious dog."},
+    {"file": "dog6.jpg", "title": "Dog 6", "caption": "Dog outdoors."},
+    {"file": "dog7.jpg", "title": "Dog 7", "caption": "Happy and playful."},
+    {"file": "dog1.mp4", "title": "Dog Video", "caption": "Short video of dog playing."}
+  ]
+}
